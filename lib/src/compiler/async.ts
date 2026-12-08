@@ -254,7 +254,7 @@ export class AsyncCompiler {
   /**
    * Handles an error that isn't part of any specific compilation.
    *
-   * If there are compilaitons running, this ends them with this error.
+   * If there are compilations running, this ends them with this error.
    * Otherwise, it saves the error for the next time the user calls a method.
    * Either way, it disposes the dispatcher.
    */

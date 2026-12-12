@@ -91,7 +91,7 @@
     "shelljs": "^0.10.0",
     "simple-git": "^4.0.1",
     "source-map-js": "^1.0.2",
-    "tar": "^7.4.3",
+    "tar": "^8.0.4",
     "ts-jest": "^29.4.11",
     "ts-node": "^10.2.1",
     "typescript": "npm:@typescript/typescript6@^6.0.2",

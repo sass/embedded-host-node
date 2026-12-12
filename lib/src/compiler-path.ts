@@ -37,6 +37,9 @@ export const compilerCommand = (() => {
   try {
     return [
       process.execPath,
+      // This is a fallback which is required indirectly through
+      // sass-embedded-all-unknown.
+
       p.join(p.dirname(require.resolve('sass')), 'sass.js'),
     ];
   } catch (e) {
